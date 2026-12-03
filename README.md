@@ -8,20 +8,6 @@ Building software, connecting systems and automating business processes.
 
 <br>
 
-<a href="https://www.linkedin.com/in/wallacepereira-in/">
-<img src="https://img.icons8.com/color/48/linkedin.png" width="20" alt="LinkedIn"/>
-</a>
-&nbsp;
-<a href="https://wallacepereiradev.vercel.app/">
-<img src="https://cdn.simpleicons.org/vercel/FFFFFF" width="20" alt="Portfolio"/>
-</a>
-&nbsp;
-<a href="mailto:wallacepereira@proton.me">
-<img src="https://cdn.simpleicons.org/protonmail/6D4AFF" width="20" alt="Email"/>
-</a>
-
-</div>
-
 ---
 
 ### About Me
