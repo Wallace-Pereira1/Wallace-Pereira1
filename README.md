@@ -72,7 +72,7 @@ Connecting the pieces: screen, API, database, automation and the right alert at 
 Bachelor's Degree in Computer Science, Dec 2025. Intermediate English at B2 level.
 
 **Today**
-Working as an AI and Full Stack Developer, and as an Automation, Integrations and Financial Operations Analyst.
+Working as an AI and Full Stack Developer, focused on automation and integrations.
 
 </td>
 </tr>
