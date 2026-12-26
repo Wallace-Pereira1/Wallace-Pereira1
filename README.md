@@ -103,7 +103,7 @@ Working as an AI and Full Stack Developer, focused on automation and integration
 Customer support lived in a single inbox, with everything mixed together. I built SAC Manager, with spreadsheet and kanban views, status, owner and history for every case.
 
 **Cash closing over WhatsApp**
-The person closing the store answers a guided WhatsApp flow instead of counting payment slips one by one. n8n checks the reported values against the ERP and sends the summary to management.
+The person closing the store answers a guided WhatsApp flow instead of counting payment slips one by one. n8n checks the reported values against the ERP and sends the summary to management. Used by more than 10 stores.
 
 **Real estate AI agent**
 The client sends the listing link or the address, the agent checks it against the CRM, qualifies the lead and helps schedule the visit. A human steps in for doubt, friction and complex closings.
