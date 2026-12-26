@@ -1,23 +1,23 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Wallace Pereira, desenvolvedor full stack, automações e IA, Rio de Janeiro" width="100%">
+<img src="assets/banner.svg" alt="Wallace Pereira em pixel art cozy, quarto à noite com janela, plantinhas, calopsita e caranguejo do Vira Maré" width="100%">
 
-### Do front ao back, ligando a operação inteira
+### ☕ Do front ao back, com calma e sem retrabalho
 
-<a href="https://wallacepereiradev.vercel.app"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-2563eb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"></a>
-<a href="https://www.instagram.com/wallacepereira.dev/"><img src="https://img.shields.io/badge/INSTAGRAM-e1306c?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-<a href="https://praiou.pages.dev"><img src="https://img.shields.io/badge/VIRA_MAR%C3%89-0ea5e9?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Vira Maré"></a>
+<a href="https://wallacepereiradev.vercel.app"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-c96f4a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"></a>
+<a href="https://www.instagram.com/wallacepereira.dev/"><img src="https://img.shields.io/badge/INSTAGRAM-b85c7a?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+<a href="https://praiou.pages.dev"><img src="https://img.shields.io/badge/VIRA_MAR%C3%89-2e7f86?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Vira Maré"></a>
 <a href="https://github.com/Wallace-Pereira1"><img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
 </div>
 
-## 👋 Bem-vindo!
+## 🌿 Bem-vindo, entra e fica à vontade
 
 <table>
 <tr>
 <td width="30%" align="center" valign="middle">
 
-<img src="assets/bemvindo.svg" alt="Caranguejo do Vira Maré acenando" width="220">
+<img src="assets/bemvindo.svg" alt="Caranguejo do Vira Maré em pixel art acenando entre plantinhas" width="220">
 
 </td>
 <td width="70%" valign="middle">
@@ -28,13 +28,14 @@
 🎓 Ciência da Computação, Estácio, dez/2025
 🤖 Agentes de IA, integrações e operação sem retrabalho
 🦀 Criador do Vira Maré, vale ir à praia agora?
+☕ Código com calma, café por perto e céu bonito
 ```
 
 </td>
 </tr>
 </table>
 
-## 🎯 Sobre mim
+## 🛋️ Sobre mim
 
 <table>
 <tr>
@@ -58,27 +59,27 @@ class Developer {
 </td>
 <td width="42%" valign="top">
 
-<img src="assets/arte.svg" alt="Mesa de trabalho à noite, céu com lua, prateleira e caranguejo do Vira Maré" width="100%">
+<img src="assets/arte.svg" alt="Quarto cozy em pixel art, mesa com monitor e abajur, plantinhas, prateleira com figures, calopsita e janela com lua" width="100%">
 
 </td>
 </tr>
 </table>
 
-- 🚀 **Foco atual:** sites, sistemas, integrações e agentes de IA que a operação consegue usar de verdade
+- 🌙 **Foco atual:** sites, sistemas, integrações e agentes de IA que a operação consegue usar de verdade
 - 🧩 **Força:** ligar as pontas, tela, API, banco, automação e aviso na hora certa
 - 🎓 **Formação:** Ciência da Computação na Estácio, concluído em dez/2025, inglês intermediário B2
 - 💼 **Hoje:** Desenvolvedor de IA e Full Stack na **Conversão.ai**, desde jun/2024, e Analista de Automação, Integrações e Operações Financeiras na **Prata e Prata**, desde jan/2026
 - 🌊 **Projeto próprio:** o Vira Maré, para decidir se vale ir à praia agora no Rio
 
-## 🦀 Projeto em destaque
+## 🦀 Projeto em destaque, direto da areia
 
-<a href="https://praiou.pages.dev"><img src="assets/viramare.svg" alt="Vira Maré, vale ir à praia agora no Rio" width="100%"></a>
+<a href="https://praiou.pages.dev"><img src="assets/viramare.svg" alt="Vira Maré em pixel art, mar à noite com lua, nuvens e caranguejo de óculos" width="100%"></a>
 
 O **Vira Maré** decide se vale ir à praia agora no Rio. Índice de 0 a 100 em 20 praias, veredito com motivo, janela de 3 horas, ajustar índice do seu jeito, relatos de quem está na areia e um céu procedural que muda com o tempo, com nuvem, estrela e lua desenhados no código. Praia sem leitura suficiente fica sem nota, sem chute.
 
 [ Abrir o app ](https://praiou.pages.dev) · [Instagram @viramare.app](https://www.instagram.com/viramare.app/) · [X @viramareapp](https://x.com/viramareapp)
 
-## ⚡ Skills
+## 🌱 Skills, sem pressa e sem exagero
 
 **💬 Linguagens**
 
@@ -98,7 +99,7 @@ APIs REST, webhooks, base de conhecimento e finetuning. Python entra quando o pr
 
 <img src="https://img.shields.io/badge/Git-f05032?style=flat-square&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub-111827?style=flat-square&logo=github&logoColor=white" alt="GitHub"> <img src="https://img.shields.io/badge/Postman-ff6c37?style=flat-square&logo=postman&logoColor=white" alt="Postman"> <img src="https://img.shields.io/badge/Cloudflare%20Pages-f38020?style=flat-square&logo=cloudflarepages&logoColor=white" alt="Cloudflare Pages"> <img src="https://img.shields.io/badge/Vercel-111827?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
 
-## 💼 Cases
+## 🧺 Cases que já saíram do papel
 
 **📥 Atendimento que saiu da caixa de e-mail**
 O SAC vivia numa única caixa de entrada, com tudo misturado. Construí o SAC Manager, com visão em planilha e kanban, status, responsável e histórico de cada caso.
@@ -116,7 +117,7 @@ Protótipo que lê tabelas de fornecedor em PDF e gera a planilha pronta: 104 li
 
 <div align="center">
 
-<img src="assets/obrigado.svg" alt="Obrigado por passar por aqui" width="520">
+<img src="assets/obrigado.svg" alt="Obrigado por passar por aqui, em pixel art cozy com plantinhas e caranguejo" width="520">
 
 <sub>Portfólio em <a href="https://wallacepereiradev.vercel.app">wallacepereiradev.vercel.app</a> · Cases no <a href="https://www.instagram.com/wallacepereira.dev/">@wallacepereira.dev</a> · Praia hoje? <a href="https://praiou.pages.dev">Vira Maré</a></sub>
 
