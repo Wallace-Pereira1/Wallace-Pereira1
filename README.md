@@ -91,7 +91,7 @@ Working as an AI and Full Stack Developer, and as an Automation, Integrations an
 
 **Automation and AI**
 
-<img src="https://img.shields.io/badge/n8n-ea4b71?style=flat-square&logo=n8n&logoColor=white" alt="n8n"> <img src="https://img.shields.io/badge/Make-6d00cc?style=flat-square&logo=make&logoColor=white" alt="Make"> <img src="https://img.shields.io/badge/AI%20Agents-374151?style=flat-square&logo=openai&logoColor=white" alt="AI Agents"> <img src="https://img.shields.io/badge/RAG-374151?style=flat-square" alt="RAG">
+<img src="https://img.shields.io/badge/n8n-ea4b71?style=flat-square&logo=n8n&logoColor=white" alt="n8n"> <img src="https://img.shields.io/badge/Make-6d00cc?style=flat-square&logo=make&logoColor=white" alt="Make"> <img src="https://img.shields.io/badge/AI%20Agents-374151?style=flat-square&logo=openai&logoColor=white" alt="AI Agents"> <img src="https://img.shields.io/badge/RAG-374151?style=flat-square" alt="RAG"> <img src="https://img.shields.io/badge/Claude%20Code-d97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"> <img src="https://img.shields.io/badge/Codex-111827?style=flat-square&logo=openai&logoColor=white" alt="Codex"> <img src="https://img.shields.io/badge/Jev-374151?style=flat-square" alt="Jev">
 
 REST APIs, webhooks, knowledge bases and finetuning. Python comes in when the problem asks for it, without being my main focus.
 
