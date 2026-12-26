@@ -14,6 +14,12 @@ I automate what takes your time. I build websites, systems, integrations and AI 
 <a href="https://github.com/Wallace-Pereira1"><img src="https://img.shields.io/badge/GitHub-111827?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
+<p align="center">
+<img src="https://media.tenor.com/TNVD-z9WYIIAAAAj/hal4822-yui-hirasawa.gif" alt="Sleepy Yui Hirasawa pixel art" height="130">
+&nbsp;&nbsp;&nbsp;
+<img src="https://i.pinimg.com/originals/ee/9d/de/ee9dde88ff4949f5984bf108bdeea0bc.gif" alt="Animated pixel art plant" height="130">
+</p>
+
 </td>
 <td width="42%" valign="top">
 
@@ -67,7 +73,7 @@ Connecting the pieces: screen, API, database, automation and the right alert at 
 Computer Science at Estácio, completed in Dec 2025. Intermediate English at B2 level.
 
 **Today**
-AI and Full Stack Developer at **Conversão.ai**, since Jun 2024, and Automation, Integrations and Financial Operations Analyst at **Prata e Prata**, since Jan 2026.
+Working as an AI and Full Stack Developer, and as an Automation, Integrations and Financial Operations Analyst.
 
 </td>
 </tr>
@@ -113,10 +119,9 @@ A prototype that reads supplier price tables from PDFs and produces a ready spre
 
 **Thanks for stopping by. The tea is warm.**
 
-<a href="https://i.pinimg.com/originals/ee/9d/de/ee9dde88ff4949f5984bf108bdeea0bc.gif"><img src="https://i.pinimg.com/originals/ee/9d/de/ee9dde88ff4949f5984bf108bdeea0bc.gif" alt="Animated plant" width="72"></a>
 <a href="https://i.pinimg.com/originals/1f/af/29/1faf29b4b45488252b003ce5d146af29.gif"><img src="https://i.pinimg.com/originals/1f/af/29/1faf29b4b45488252b003ce5d146af29.gif" alt="Animated plant with leaves" width="72"></a>
 
-<sub>Cozy references shared by Wallace: plant GIFs linked from Pinterest, cat image from an external reference, and <a href="https://tenor.com/pt-BR/view/hal4822-yui-hirasawa-k-on-pixel-yui-sleepy-gif-5536406063300370562">sleepy Yui on Tenor</a>. External art belongs to its creators.</sub>
+<sub>Cozy references shared by Wallace: plant GIFs linked from Pinterest, cat image from an external reference, and sleepy Yui GIF linked from <a href="https://tenor.com/pt-BR/view/hal4822-yui-hirasawa-k-on-pixel-yui-sleepy-gif-5536406063300370562">Tenor</a>. External art belongs to its creators.</sub>
 
 <sub>Portfolio at <a href="https://wallacepereiradev.vercel.app">wallacepereiradev.vercel.app</a> · Projects on <a href="https://www.instagram.com/wallacepereira.dev/">@wallacepereira.dev</a></sub>
 
