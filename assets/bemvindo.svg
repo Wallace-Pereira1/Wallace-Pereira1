@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="300" viewBox="0 0 360 300" role="img" aria-label="Caranguejo do Vira Maré acenando">
+<defs><radialGradient id="glow" cx=".5" cy=".45" r=".55"><stop offset="0" stop-color="#38bdf8" stop-opacity=".45"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient></defs>
+<circle cx="180" cy="155" r="140" fill="url(#glow)"/>
+<g font-family="Segoe UI, Arial, sans-serif"><text x="252" y="62" font-size="34" font-weight="800" fill="#f59e0b" transform="rotate(8 252 62)">oi!</text></g>
+<g transform="translate(175,150)">
+<path d="M-72 62 Q-128 40 -118 -12" stroke="#ea580c" stroke-width="19" fill="none" stroke-linecap="round"/>
+<circle cx="-120" cy="-24" r="30" fill="#f97316"/><path d="M-120 -54 L-98 -24 L-140 -18 Z" fill="#ffedd5"/>
+<g>
+<animateTransform attributeName="transform" type="rotate" values="0 72 52; -18 72 52; 8 72 52; 0 72 52" dur="1.6s" repeatCount="indefinite"/>
+<path d="M72 52 Q126 22 112 -38" stroke="#ea580c" stroke-width="19" fill="none" stroke-linecap="round"/>
+<circle cx="110" cy="-52" r="31" fill="#f97316"/><path d="M110 -83 L132 -52 L92 -46 Z" fill="#ffedd5"/>
+</g>
+<ellipse cx="0" cy="48" rx="82" ry="56" fill="#f97316"/>
+<ellipse cx="0" cy="66" rx="52" ry="34" fill="#fb923c"/>
+<circle cx="-30" cy="22" r="21" fill="#111827"/><circle cx="30" cy="22" r="21" fill="#111827"/>
+<circle cx="-37" cy="15" r="6" fill="#fff"/><circle cx="23" cy="15" r="6" fill="#fff"/>
+<rect x="-54" y="14" width="108" height="11" rx="5" fill="#111827"/>
+<path d="M-18 58 Q0 72 18 58" stroke="#7c2d12" stroke-width="6" fill="none" stroke-linecap="round"/>
+<circle cx="-58" cy="50" r="11" fill="#fdba74" opacity=".85"/><circle cx="58" cy="50" r="11" fill="#fdba74" opacity=".85"/>
+<path d="M-48 96 L-72 122 M0 104 L0 130 M48 96 L72 122" stroke="#ea580c" stroke-width="12" stroke-linecap="round"/>
+</g>
+<path d="M28 282 Q90 262 152 280 T276 278 T352 272" stroke="#38bdf8" stroke-width="7" fill="none" stroke-linecap="round" opacity=".75"/>
+</svg>

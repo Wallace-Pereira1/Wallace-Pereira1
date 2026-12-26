@@ -4,12 +4,35 @@
 
 ### Do front ao back, ligando a operação inteira
 
-<a href="https://wallacepereiradev.vercel.app"><img src="https://img.shields.io/badge/PORTFÓLIO-2563eb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"></a>
+<a href="https://wallacepereiradev.vercel.app"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-2563eb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"></a>
 <a href="https://www.instagram.com/wallacepereira.dev/"><img src="https://img.shields.io/badge/INSTAGRAM-e1306c?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-<a href="https://praiou.pages.dev"><img src="https://img.shields.io/badge/VIRA_MARÉ-0ea5e9?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Vira Maré"></a>
+<a href="https://praiou.pages.dev"><img src="https://img.shields.io/badge/VIRA_MAR%C3%89-0ea5e9?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Vira Maré"></a>
 <a href="https://github.com/Wallace-Pereira1"><img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
 </div>
+
+## 👋 Bem-vindo!
+
+<table>
+<tr>
+<td width="30%" align="center" valign="middle">
+
+<img src="assets/bemvindo.svg" alt="Caranguejo do Vira Maré acenando" width="220">
+
+</td>
+<td width="70%" valign="middle">
+
+```text
+👋 Oi, eu sou o Wallace de Carvalho Pereira
+🌴 Desenvolvedor full stack e de automações no Rio
+🎓 Ciência da Computação, Estácio, dez/2025
+🤖 Agentes de IA, integrações e operação sem retrabalho
+🦀 Criador do Vira Maré, vale ir à praia agora?
+```
+
+</td>
+</tr>
+</table>
 
 ## 🎯 Sobre mim
 
@@ -55,51 +78,25 @@ O **Vira Maré** decide se vale ir à praia agora no Rio. Índice de 0 a 100 em 
 
 [ Abrir o app ](https://praiou.pages.dev) · [Instagram @viramare.app](https://www.instagram.com/viramare.app/) · [X @viramareapp](https://x.com/viramareapp)
 
-## ⚡ Tech Stack
+## ⚡ Skills
 
-**🎨 Frontend**
+**💬 Linguagens**
 
-<p>
-<img src="https://cdn.simpleicons.org/typescript" height="36" alt="TypeScript" title="TypeScript"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/javascript" height="36" alt="JavaScript" title="JavaScript"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/react" height="36" alt="React" title="React"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/angular/DD0031" height="36" alt="Angular" title="Angular"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/vite" height="36" alt="Vite" title="Vite"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/tailwindcss" height="36" alt="Tailwind CSS" title="Tailwind CSS"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/html5" height="36" alt="HTML5" title="HTML5"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/css" height="36" alt="CSS" title="CSS"/>
-</p>
+<img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-b7a400?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python">
 
-**🗄️ Backend e dados**
+**🌐 Web dev**
 
-<p>
-<img src="https://cdn.simpleicons.org/nodedotjs" height="36" alt="Node.js" title="Node.js"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/postgresql" height="36" alt="PostgreSQL" title="PostgreSQL"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/mysql" height="36" alt="MySQL" title="MySQL"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/supabase" height="36" alt="Supabase" title="Supabase"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/python" height="36" alt="Python" title="Python"/>
-</p>
-
-Python entra quando o problema pede, sem ser meu foco principal.
+<img src="https://img.shields.io/badge/React-0e7490?style=flat-square&logo=react&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/Angular-dd0031?style=flat-square&logo=angular&logoColor=white" alt="Angular"> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/Vite-646cff?style=flat-square&logo=vite&logoColor=white" alt="Vite"> <img src="https://img.shields.io/badge/Tailwind%20CSS-0f766e?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/HTML5-e34f26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css&logoColor=white" alt="CSS"> <img src="https://img.shields.io/badge/PostgreSQL-4169e1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/MySQL-4479a1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"> <img src="https://img.shields.io/badge/Supabase-1f7a4d?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
 
 **🤖 Automação e IA**
 
-<p>
-<img src="https://cdn.simpleicons.org/n8n" height="36" alt="n8n" title="n8n"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/make" height="36" alt="Make" title="Make"/>
-</p>
+<img src="https://img.shields.io/badge/n8n-ea4b71?style=flat-square&logo=n8n&logoColor=white" alt="n8n"> <img src="https://img.shields.io/badge/Make-6d00cc?style=flat-square&logo=make&logoColor=white" alt="Make"> <img src="https://img.shields.io/badge/Agentes%20de%20IA-7c3aed?style=flat-square&logo=openai&logoColor=white" alt="Agentes de IA"> <img src="https://img.shields.io/badge/RAG-2563eb?style=flat-square&logo=databricks&logoColor=white" alt="RAG">
 
-Agentes de IA, RAG, base de conhecimento, finetuning, APIs REST e webhooks.
+APIs REST, webhooks, base de conhecimento e finetuning. Python entra quando o problema pede, sem ser meu foco principal.
 
-**🛠️ Ferramentas**
+**🛠️ Tools**
 
-<p>
-<img src="https://cdn.simpleicons.org/git" height="36" alt="Git" title="Git"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/github/8b949e" height="36" alt="GitHub" title="GitHub"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/postman" height="36" alt="Postman" title="Postman"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/cloudflarepages" height="36" alt="Cloudflare Pages" title="Cloudflare Pages"/>&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/vercel/8b949e" height="36" alt="Vercel" title="Vercel"/>
-</p>
+<img src="https://img.shields.io/badge/Git-f05032?style=flat-square&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub-111827?style=flat-square&logo=github&logoColor=white" alt="GitHub"> <img src="https://img.shields.io/badge/Postman-ff6c37?style=flat-square&logo=postman&logoColor=white" alt="Postman"> <img src="https://img.shields.io/badge/Cloudflare%20Pages-f38020?style=flat-square&logo=cloudflarepages&logoColor=white" alt="Cloudflare Pages"> <img src="https://img.shields.io/badge/Vercel-111827?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
 
 ## 💼 Cases
 
@@ -118,6 +115,8 @@ Protótipo que lê tabelas de fornecedor em PDF e gera a planilha pronta: 104 li
 ---
 
 <div align="center">
+
+<img src="assets/obrigado.svg" alt="Obrigado por passar por aqui" width="520">
 
 <sub>Portfólio em <a href="https://wallacepereiradev.vercel.app">wallacepereiradev.vercel.app</a> · Cases no <a href="https://www.instagram.com/wallacepereira.dev/">@wallacepereira.dev</a> · Praia hoje? <a href="https://praiou.pages.dev">Vira Maré</a></sub>
 

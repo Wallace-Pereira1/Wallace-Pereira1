@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="64" viewBox="0 0 760 64" role="img" aria-label="Obrigado por passar por aqui">
+<text x="8" y="42" font-family="Consolas, monospace" font-size="30" fill="#fb923c">Obrigado por passar por aqui!</text>
+<rect x="478" y="14" width="13" height="34" fill="#fb923c"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
+<text x="512" y="42" font-size="30">🦀</text>
+</svg>
