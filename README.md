@@ -27,7 +27,7 @@ I automate what takes your time. I build websites, systems, integrations and AI 
 
 - Full stack and automation developer in Rio
 - Bachelor's Degree in Computer Science, Dec 2025
-- Agents, integrations and operations without rework
+- AI Agents, integrations and operations without rework
 - Calm code, tea nearby and a pretty sky
 
 <div align="center">
