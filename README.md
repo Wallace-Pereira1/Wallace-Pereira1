@@ -117,8 +117,6 @@ A prototype that reads supplier price tables from PDFs and produces a ready spre
 
 <a href="https://i.pinimg.com/originals/1f/af/29/1faf29b4b45488252b003ce5d146af29.gif"><img src="https://i.pinimg.com/originals/1f/af/29/1faf29b4b45488252b003ce5d146af29.gif" alt="Animated plant with leaves" width="72"></a>
 
-<sub>External art belongs to its creators.</sub>
-
 <sub>Portfolio at <a href="https://wallacepereiradev.vercel.app">wallacepereiradev.vercel.app</a> · Projects on <a href="https://www.instagram.com/wallacepereira.dev/">@wallacepereira.dev</a></sub>
 
 </div>
