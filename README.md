@@ -44,7 +44,7 @@
 class Developer {
   constructor() {
     this.nome = "Wallace de Carvalho Pereira";
-    this.cargo = "Full Stack, Automações & IA";
+    this.cargo = "Full Stack, Automações e Agentes de IA";
     this.base = "Rio de Janeiro, Brasil";
     this.foco = "tirar trabalho manual da operação";
   }
