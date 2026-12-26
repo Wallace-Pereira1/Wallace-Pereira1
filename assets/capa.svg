@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Wallace Pereira, desenvolvedor full stack e automações">
+  <rect width="1200" height="360" fill="#12161B"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#A8B6C3"/>
+  <g fill="none" stroke="#33404E" stroke-width="2">
+    <path d="M-40 292 C 160 252, 300 332, 520 292 S 880 252, 1240 302"/>
+    <path d="M-40 318 C 180 282, 340 352, 560 318 S 900 282, 1240 328" opacity="0.7"/>
+    <path d="M-40 266 C 140 232, 320 302, 540 266 S 860 232, 1240 276" opacity="0.45"/>
+  </g>
+  <circle cx="1046" cy="92" r="44" fill="none" stroke="#A8B6C3" stroke-width="2" opacity="0.55"/>
+  <circle cx="1046" cy="92" r="27" fill="none" stroke="#EEF2F6" stroke-width="2" opacity="0.8"/>
+  <text x="72" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" letter-spacing="5" fill="#A8B6C3">RIO DE JANEIRO · BRASIL</text>
+  <text x="70" y="196" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="72" font-weight="700" fill="#EEF2F6">Wallace Pereira</text>
+  <text x="72" y="244" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" fill="#C2CBD5">Desenvolvedor full stack e automações</text>
+  <text x="72" y="286" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#A8B6C3">Automatizo o que toma seu tempo.</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Vira Maré, vale ir à praia agora no Rio">
+  <rect width="1200" height="300" fill="#0E2A47"/>
+  <g fill="#EEF2F6">
+    <circle cx="120" cy="52" r="2.4" opacity="0.8"/><circle cx="300" cy="34" r="1.8" opacity="0.6"/>
+    <circle cx="520" cy="64" r="2.2" opacity="0.7"/><circle cx="760" cy="40" r="1.7" opacity="0.55"/>
+    <circle cx="980" cy="58" r="2.3" opacity="0.75"/><circle cx="1110" cy="36" r="1.8" opacity="0.6"/>
+  </g>
+  <circle cx="1064" cy="86" r="34" fill="#EEF2F6"/>
+  <circle cx="1064" cy="86" r="52" fill="none" stroke="#EEF2F6" stroke-width="2" opacity="0.35"/>
+  <g fill="none" stroke="#7FB3D9" stroke-width="3" stroke-linecap="round">
+    <path d="M-30 238 C 150 202, 300 268, 500 238 S 850 202, 1230 246"/>
+    <path d="M-30 264 C 170 232, 330 290, 540 264 S 880 232, 1230 270" opacity="0.65"/>
+  </g>
+  <!-- caranguejo -->
+  <g transform="translate(118,128)">
+    <ellipse cx="0" cy="34" rx="62" ry="42" fill="#E85D26"/>
+    <circle cx="-78" cy="-6" r="30" fill="#E85D26"/>
+    <circle cx="78" cy="-6" r="30" fill="#E85D26"/>
+    <path d="M-78 -34 L-58 -12 L-92 -10 Z" fill="#0E2A47"/>
+    <path d="M78 -34 L58 -12 L92 -10 Z" fill="#0E2A47"/>
+    <g stroke="#E85D26" stroke-width="11" stroke-linecap="round" fill="none">
+      <path d="M-52 58 L-96 84"/><path d="M-34 70 L-66 102"/>
+      <path d="M52 58 L96 84"/><path d="M34 70 L66 102"/>
+    </g>
+    <rect x="-46" y="6" width="38" height="22" rx="10" fill="#12161B"/>
+    <rect x="8" y="6" width="38" height="22" rx="10" fill="#12161B"/>
+    <rect x="-10" y="13" width="20" height="6" fill="#12161B"/>
+    <path d="M-20 52 Q 0 66 20 52" fill="none" stroke="#12161B" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <text x="268" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#EEF2F6">Vira Maré</text>
+  <text x="270" y="184" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="25" fill="#C2CBD5">Vale ir à praia agora no Rio?</text>
+  <text x="270" y="218" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#A8B6C3">Índice de 0 a 100 em 20 praias, veredito com motivo e relatos de quem está na areia.</text>
+</svg>
