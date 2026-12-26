@@ -26,10 +26,9 @@ I automate what takes your time. I build websites, systems, integrations and AI 
 ### Welcome, come in and make yourself at home
 
 - Full stack and automation developer in Rio
-- Computer Science, Estácio, Dec 2025
-- AI agents, integrations and operations without rework
+- Bachelor's Degree in Computer Science, Dec 2025
+- Agents, integrations and operations without rework
 - Calm code, tea nearby and a pretty sky
-- Totoro fan, plant person, cozy corners welcome
 
 <div align="center">
 <img src="assets/cat-dev-photo.svg" alt="White cat wearing headphones at a keyboard" width="190">
@@ -70,7 +69,7 @@ Websites, systems, integrations and AI agents that operations teams can actually
 Connecting the pieces: screen, API, database, automation and the right alert at the right time.
 
 **Education**
-Computer Science at Estácio, completed in Dec 2025. Intermediate English at B2 level.
+Bachelor's Degree in Computer Science, Dec 2025. Intermediate English at B2 level.
 
 **Today**
 Working as an AI and Full Stack Developer, and as an Automation, Integrations and Financial Operations Analyst.
@@ -93,7 +92,6 @@ Working as an AI and Full Stack Developer, and as an Automation, Integrations an
 
 <img src="https://img.shields.io/badge/n8n-ea4b71?style=flat-square&logo=n8n&logoColor=white" alt="n8n"> <img src="https://img.shields.io/badge/Make-6d00cc?style=flat-square&logo=make&logoColor=white" alt="Make"> <img src="https://img.shields.io/badge/AI%20Agents-374151?style=flat-square&logo=openai&logoColor=white" alt="AI Agents"> <img src="https://img.shields.io/badge/RAG-374151?style=flat-square" alt="RAG"> <img src="https://img.shields.io/badge/Claude%20Code-d97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"> <img src="https://img.shields.io/badge/Codex-111827?style=flat-square&logo=openai&logoColor=white" alt="Codex"> <img src="https://img.shields.io/badge/Jev-374151?style=flat-square" alt="Jev">
 
-REST APIs, webhooks, knowledge bases and finetuning. Python comes in when the problem asks for it, without being my main focus.
 
 **Tools**
 
@@ -117,11 +115,9 @@ A prototype that reads supplier price tables from PDFs and produces a ready spre
 
 <div align="center">
 
-**Thanks for stopping by. The tea is warm.**
-
 <a href="https://i.pinimg.com/originals/1f/af/29/1faf29b4b45488252b003ce5d146af29.gif"><img src="https://i.pinimg.com/originals/1f/af/29/1faf29b4b45488252b003ce5d146af29.gif" alt="Animated plant with leaves" width="72"></a>
 
-<sub>Cozy references shared by Wallace: plant GIFs linked from Pinterest, cat image from an external reference, and sleepy Yui GIF linked from <a href="https://tenor.com/pt-BR/view/hal4822-yui-hirasawa-k-on-pixel-yui-sleepy-gif-5536406063300370562">Tenor</a>. External art belongs to its creators.</sub>
+<sub>External art belongs to its creators.</sub>
 
 <sub>Portfolio at <a href="https://wallacepereiradev.vercel.app">wallacepereiradev.vercel.app</a> · Projects on <a href="https://www.instagram.com/wallacepereira.dev/">@wallacepereira.dev</a></sub>
 
