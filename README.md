@@ -1,12 +1,11 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Wallace Pereira em pixel art cozy, quarto à noite com janela, plantinhas, calopsita e caranguejo do Vira Maré" width="100%">
+<img src="assets/banner.svg" alt="Wallace Pereira em pixel art cozy, quarto à noite com janela, plantinhas, calopsita e caranguejo fofo" width="100%">
 
 ### ☕ Do front ao back, com calma e sem retrabalho
 
 <a href="https://wallacepereiradev.vercel.app"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-c96f4a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio"></a>
 <a href="https://www.instagram.com/wallacepereira.dev/"><img src="https://img.shields.io/badge/INSTAGRAM-b85c7a?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-<a href="https://praiou.pages.dev"><img src="https://img.shields.io/badge/VIRA_MAR%C3%89-2e7f86?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Vira Maré"></a>
 <a href="https://github.com/Wallace-Pereira1"><img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
 </div>
@@ -17,7 +16,7 @@
 <tr>
 <td width="30%" align="center" valign="middle">
 
-<img src="assets/bemvindo.svg" alt="Caranguejo do Vira Maré em pixel art acenando entre plantinhas" width="220">
+<img src="assets/bemvindo.svg" alt="Caranguejo fofo em pixel art acenando entre plantinhas" width="220">
 
 </td>
 <td width="70%" valign="middle">
@@ -27,7 +26,7 @@
 🌴 Desenvolvedor full stack e de automações no Rio
 🎓 Ciência da Computação, Estácio, dez/2025
 🤖 Agentes de IA, integrações e operação sem retrabalho
-🦀 Criador do Vira Maré, vale ir à praia agora?
+🌿 Gosto de transformar ideia em produto usável
 ☕ Código com calma, café por perto e céu bonito
 ```
 
@@ -69,15 +68,6 @@ class Developer {
 - 🧩 **Força:** ligar as pontas, tela, API, banco, automação e aviso na hora certa
 - 🎓 **Formação:** Ciência da Computação na Estácio, concluído em dez/2025, inglês intermediário B2
 - 💼 **Hoje:** Desenvolvedor de IA e Full Stack na **Conversão.ai**, desde jun/2024, e Analista de Automação, Integrações e Operações Financeiras na **Prata e Prata**, desde jan/2026
-- 🌊 **Projeto próprio:** o Vira Maré, para decidir se vale ir à praia agora no Rio
-
-## 🦀 Projeto em destaque, direto da areia
-
-<a href="https://praiou.pages.dev"><img src="assets/viramare.svg" alt="Vira Maré em pixel art, mar à noite com lua, nuvens e caranguejo de óculos" width="100%"></a>
-
-O **Vira Maré** decide se vale ir à praia agora no Rio. Índice de 0 a 100 em 20 praias, veredito com motivo, janela de 3 horas, ajustar índice do seu jeito, relatos de quem está na areia e um céu procedural que muda com o tempo, com nuvem, estrela e lua desenhados no código. Praia sem leitura suficiente fica sem nota, sem chute.
-
-[ Abrir o app ](https://praiou.pages.dev) · [Instagram @viramare.app](https://www.instagram.com/viramare.app/) · [X @viramareapp](https://x.com/viramareapp)
 
 ## 🌱 Skills, sem pressa e sem exagero
 
@@ -119,6 +109,6 @@ Protótipo que lê tabelas de fornecedor em PDF e gera a planilha pronta: 104 li
 
 <img src="assets/obrigado.svg" alt="Obrigado por passar por aqui, em pixel art cozy com plantinhas e caranguejo" width="520">
 
-<sub>Portfólio em <a href="https://wallacepereiradev.vercel.app">wallacepereiradev.vercel.app</a> · Cases no <a href="https://www.instagram.com/wallacepereira.dev/">@wallacepereira.dev</a> · Praia hoje? <a href="https://praiou.pages.dev">Vira Maré</a></sub>
+<sub>Portfólio em <a href="https://wallacepereiradev.vercel.app">wallacepereiradev.vercel.app</a> · Cases no <a href="https://www.instagram.com/wallacepereira.dev/">@wallacepereira.dev</a></sub>
 
 </div>
