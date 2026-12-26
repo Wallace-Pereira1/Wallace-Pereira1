@@ -18,6 +18,9 @@
 
 <img src="assets/bemvindo.svg" alt="Pixel art hanging plants, leaves and little lights saying hi" width="220">
 
+<a href="https://i.pinimg.com/originals/ee/9d/de/ee9dde88ff4949f5984bf108bdeea0bc.gif"><img src="https://i.pinimg.com/originals/ee/9d/de/ee9dde88ff4949f5984bf108bdeea0bc.gif" alt="Animated pixel art plant" width="84"></a>
+<a href="https://i.pinimg.com/originals/1f/af/29/1faf29b4b45488252b003ce5d146af29.gif"><img src="https://i.pinimg.com/originals/1f/af/29/1faf29b4b45488252b003ce5d146af29.gif" alt="Animated pixel art plant with leaves" width="84"></a>
+
 </td>
 <td width="70%" valign="middle">
 
@@ -59,6 +62,8 @@ class Developer {
 <td width="42%" valign="top">
 
 <img src="assets/arte.svg" alt="Pixel art shelves with varied small potted plants, leaves and little lights under the moon" width="100%">
+
+<div align="center"><img src="assets/cat-dev.svg" alt="Pixel art white cat wearing headphones at a keyboard, with a soda can and a small plant" width="240"></div>
 
 </td>
 </tr>
@@ -108,6 +113,10 @@ A prototype that reads supplier price tables from PDFs and produces a ready spre
 <div align="center">
 
 <img src="assets/obrigado.svg" alt="Thanks for stopping by, with pixel art leaves, little lights and small plants" width="520">
+
+<img src="assets/sleepy.svg" alt="Sleepy pixel art girl resting under a crescent moon, next to a small plant" width="260">
+
+<sub>Cozy plant GIFs linked from Pinterest references. Cat and sleepy pixel art drawn for this profile.</sub>
 
 <sub>Portfolio at <a href="https://wallacepereiradev.vercel.app">wallacepereiradev.vercel.app</a> · Projects on <a href="https://www.instagram.com/wallacepereira.dev/">@wallacepereira.dev</a></sub>
 
