@@ -99,17 +99,23 @@ Working as an AI and Full Stack Developer, focused on automation and integration
 
 ## Projects
 
+**Real estate AI agent**
+The client sends the listing link or the address, the agent checks it against the CRM, qualifies the lead and helps schedule the visit. A human steps in for doubt, friction and complex closings.
+
 **Support that left the email inbox**
 Customer support lived in a single inbox, with everything mixed together. I built SAC Manager, with spreadsheet and kanban views, status, owner and history for every case.
 
 **Cash closing over WhatsApp**
 The person closing the store answers a guided WhatsApp flow instead of counting payment slips one by one. n8n checks the reported values against the ERP and sends the summary to management. Used by more than 10 stores.
 
-**Real estate AI agent**
-The client sends the listing link or the address, the agent checks it against the CRM, qualifies the lead and helps schedule the visit. A human steps in for doubt, friction and complex closings.
-
 **Reading price tables from PDFs**
 A prototype that reads supplier price tables from PDFs and produces a ready spreadsheet: 104 lines read, 93 ready, 9 flagged for human review and 2 unavailable, without inventing corrections where the document cannot be read.
+
+**CAPCRJ, digital quotes for electrical services**
+A mobile-first website with a service catalog in plain language, one service at a time, and a direct quote request. [capcrj.pages.dev](https://capcrj.pages.dev)
+
+**Vira Maré, is today a beach day in Rio?**
+A 0 to 100 index for 20 Rio beaches, with a verdict and the reason behind it, a three-hour window and reports from people already on the sand. [praiou.pages.dev](https://praiou.pages.dev)
 
 ---
 
